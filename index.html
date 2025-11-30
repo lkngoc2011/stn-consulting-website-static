@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="STN Global Development & Consulting - Dịch vụ tư vấn và thủ tục doanh nghiệp chuyên nghiệp">
+  <meta name="keywords" content="tư vấn doanh nghiệp, thủ tục doanh nghiệp, consulting, business development">
+  <title>STN Global Development & Consulting</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+
+  <!-- Facebook Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Facebook Pixel Code -->
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-logo">
+        <img src="assets/logo.png" alt="STN Logo">
+      </a>
+
+      <ul class="navbar-menu" id="navbarMenu">
+        <li><a href="#home" data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+        <li><a href="#services" data-vi="Dịch vụ" data-en="Services">Dịch vụ</a></li>
+        <li><a href="#about" data-vi="Về chúng tôi" data-en="About Us">Về chúng tôi</a></li>
+        <li><a href="#process" data-vi="Quy trình" data-en="Process">Quy trình</a></li>
+        <li><a href="#testimonials" data-vi="Đánh giá" data-en="Testimonials">Đánh giá</a></li>
+        <li><a href="#contact" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+
+        <li class="lang-switcher">
+          <button class="lang-btn active" data-lang="vi">VI</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </li>
+      </ul>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero section" id="home">
+    <div class="container">
+      <div class="hero-content fade-in">
+        <h1 class="gradient-text" data-vi="Giải pháp tư vấn doanh nghiệp toàn diện"
+          data-en="Comprehensive Business Consulting Solutions">
+          Giải pháp tư vấn doanh nghiệp toàn diện
+        </h1>
+        <p data-vi="Chúng tôi đồng hành cùng doanh nghiệp phát triển bền vững với các dịch vụ tư vấn chuyên nghiệp và thủ tục pháp lý hoàn hảo."
+          data-en="We partner with businesses for sustainable growth through professional consulting services and seamless legal procedures.">
+          Chúng tôi đồng hành cùng doanh nghiệp phát triển bền vững với các dịch vụ tư vấn chuyên nghiệp và thủ tục pháp
+          lý hoàn hảo.
+        </p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#contact" class="btn btn-primary" data-vi="Liên hệ ngay" data-en="Contact Us Now">Liên hệ ngay</a>
+          <a href="#services" class="btn btn-secondary" data-vi="Khám phá dịch vụ" data-en="Explore Services">Khám phá
+            dịch vụ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2 data-vi="Dịch vụ của chúng tôi" data-en="Our Services">Dịch vụ của chúng tôi</h2>
+        <p data-vi="Cung cấp giải pháp toàn diện cho mọi nhu cầu doanh nghiệp"
+          data-en="Providing comprehensive solutions for all business needs">
+          Cung cấp giải pháp toàn diện cho mọi nhu cầu doanh nghiệp
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon">🏢</div>
+          <h3 data-vi="Thành lập doanh nghiệp" data-en="Business Registration">Thành lập doanh nghiệp</h3>
+          <p data-vi="Hỗ trợ thủ tục thành lập công ty, doanh nghiệp nhanh chóng, chính xác với chi phí tối ưu."
+            data-en="Fast and accurate business registration support with optimized costs.">
+            Hỗ trợ thủ tục thành lập công ty, doanh nghiệp nhanh chóng, chính xác với chi phí tối ưu.
+          </p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">📋</div>
+          <h3 data-vi="Giấy phép kinh doanh" data-en="Business Licenses">Giấy phép kinh doanh</h3>
+          <p data-vi="Tư vấn và làm thủ tục các loại giấy phép kinh doanh theo quy định pháp luật hiện hành."
+            data-en="Consulting and processing business licenses according to current regulations.">
+            Tư vấn và làm thủ tục các loại giấy phép kinh doanh theo quy định pháp luật hiện hành.
+          </p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">💼</div>
+          <h3 data-vi="Tư vấn chiến lược" data-en="Strategic Consulting">Tư vấn chiến lược</h3>
+          <p data-vi="Tư vấn chiến lược phát triển, mở rộng thị trường và tối ưu hóa hoạt động kinh doanh."
+            data-en="Strategic development consulting, market expansion, and business optimization.">
+            Tư vấn chiến lược phát triển, mở rộng thị trường và tối ưu hóa hoạt động kinh doanh.
+          </p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">📊</div>
+          <h3 data-vi="Kế toán & Thuế" data-en="Accounting & Tax">Kế toán & Thuế</h3>
+          <p data-vi="Dịch vụ kế toán, báo cáo thuế và tư vấn tối ưu hóa nghĩa vụ thuế cho doanh nghiệp."
+            data-en="Accounting services, tax reporting, and tax optimization consulting.">
+            Dịch vụ kế toán, báo cáo thuế và tư vấn tối ưu hóa nghĩa vụ thuế cho doanh nghiệp.
+          </p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">⚖️</div>
+          <h3 data-vi="Pháp lý doanh nghiệp" data-en="Corporate Legal">Pháp lý doanh nghiệp</h3>
+          <p data-vi="Tư vấn pháp lý, soạn thảo hợp đồng và giải quyết tranh chấp doanh nghiệp."
+            data-en="Legal consulting, contract drafting, and business dispute resolution.">
+            Tư vấn pháp lý, soạn thảo hợp đồng và giải quyết tranh chấp doanh nghiệp.
+          </p>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon">🌐</div>
+          <h3 data-vi="Đầu tư nước ngoài" data-en="Foreign Investment">Đầu tư nước ngoài</h3>
+          <p data-vi="Hỗ trợ thủ tục đầu tư nước ngoài, thành lập văn phòng đại diện và chi nhánh."
+            data-en="Foreign investment procedures, representative office and branch establishment.">
+            Hỗ trợ thủ tục đầu tư nước ngoài, thành lập văn phòng đại diện và chi nhánh.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text slide-in-left">
+          <h2 data-vi="Về STN Global" data-en="About STN Global">Về STN Global</h2>
+          <p data-vi="STN Global Development & Consulting là đơn vị tư vấn hàng đầu với đội ngũ chuyên gia giàu kinh nghiệm, cam kết mang đến giải pháp tối ưu cho doanh nghiệp."
+            data-en="STN Global Development & Consulting is a leading consulting firm with experienced experts, committed to providing optimal solutions for businesses.">
+            STN Global Development & Consulting là đơn vị tư vấn hàng đầu với đội ngũ chuyên gia giàu kinh nghiệm, cam
+            kết mang đến giải pháp tối ưu cho doanh nghiệp.
+          </p>
+
+          <div class="about-values">
+            <div class="value-item">
+              <div class="value-icon">✓</div>
+              <div>
+                <h4 data-vi="Chuyên nghiệp" data-en="Professional">Chuyên nghiệp</h4>
+                <p data-vi="Đội ngũ tư vấn viên được đào tạo bài bản, chuyên sâu"
+                  data-en="Well-trained and specialized consulting team">
+                  Đội ngũ tư vấn viên được đào tạo bài bản, chuyên sâu
+                </p>
+              </div>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon">✓</div>
+              <div>
+                <h4 data-vi="Uy tín" data-en="Reputable">Uy tín</h4>
+                <p data-vi="Hơn 10 năm kinh nghiệm phục vụ hàng nghìn khách hàng"
+                  data-en="Over 10 years of experience serving thousands of clients">
+                  Hơn 10 năm kinh nghiệm phục vụ hàng nghìn khách hàng
+                </p>
+              </div>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon">✓</div>
+              <div>
+                <h4 data-vi="Hiệu quả" data-en="Effective">Hiệu quả</h4>
+                <p data-vi="Giải pháp tối ưu, tiết kiệm thời gian và chi phí"
+                  data-en="Optimal solutions, saving time and costs">
+                  Giải pháp tối ưu, tiết kiệm thời gian và chi phí
+                </p>
+              </div>
+            </div>
+
+            <div class="value-item">
+              <div class="value-icon">✓</div>
+              <div>
+                <h4 data-vi="Tận tâm" data-en="Dedicated">Tận tâm</h4>
+                <p data-vi="Đồng hành và hỗ trợ khách hàng 24/7" data-en="Accompanying and supporting clients 24/7">
+                  Đồng hành và hỗ trợ khách hàng 24/7
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image slide-in-right">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=400&fit=crop" alt="STN Team">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2 data-vi="Quy trình làm việc" data-en="Work Process">Quy trình làm việc</h2>
+        <p data-vi="4 bước đơn giản để bắt đầu hợp tác" data-en="4 simple steps to start cooperation">
+          4 bước đơn giản để bắt đầu hợp tác
+        </p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-step fade-in">
+          <div class="step-content">
+            <h3 data-vi="Tư vấn & Phân tích" data-en="Consulting & Analysis">Tư vấn & Phân tích</h3>
+            <p data-vi="Lắng nghe nhu cầu, phân tích tình hình và đưa ra giải pháp phù hợp nhất"
+              data-en="Listen to needs, analyze situation, and provide the most suitable solution">
+              Lắng nghe nhu cầu, phân tích tình hình và đưa ra giải pháp phù hợp nhất
+            </p>
+          </div>
+          <div class="step-number">1</div>
+          <div></div>
+        </div>
+
+        <div class="process-step fade-in">
+          <div></div>
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3 data-vi="Lập kế hoạch" data-en="Planning">Lập kế hoạch</h3>
+            <p data-vi="Xây dựng lộ trình chi tiết, phân công nhiệm vụ và thời gian thực hiện"
+              data-en="Build detailed roadmap, assign tasks and execution timeline">
+              Xây dựng lộ trình chi tiết, phân công nhiệm vụ và thời gian thực hiện
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step fade-in">
+          <div class="step-content">
+            <h3 data-vi="Triển khai" data-en="Implementation">Triển khai</h3>
+            <p data-vi="Thực hiện các thủ tục, giấy tờ theo đúng quy định và tiêu chuẩn"
+              data-en="Execute procedures and documentation according to regulations and standards">
+              Thực hiện các thủ tục, giấy tờ theo đúng quy định và tiêu chuẩn
+            </p>
+          </div>
+          <div class="step-number">3</div>
+          <div></div>
+        </div>
+
+        <div class="process-step fade-in">
+          <div></div>
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3 data-vi="Bàn giao & Hỗ trợ" data-en="Handover & Support">Bàn giao & Hỗ trợ</h3>
+            <p data-vi="Bàn giao kết quả và tiếp tục hỗ trợ sau dịch vụ"
+              data-en="Deliver results and continue post-service support">
+              Bàn giao kết quả và tiếp tục hỗ trợ sau dịch vụ
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2 data-vi="Khách hàng nói gì về chúng tôi" data-en="What Our Clients Say">Khách hàng nói gì về chúng tôi</h2>
+        <p data-vi="Phản hồi từ những khách hàng đã tin tưởng và sử dụng dịch vụ"
+          data-en="Feedback from clients who trusted and used our services">
+          Phản hồi từ những khách hàng đã tin tưởng và sử dụng dịch vụ
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in">
+          <p class="testimonial-text"
+            data-vi="Dịch vụ tư vấn rất chuyên nghiệp, giúp công ty chúng tôi tiết kiệm được rất nhiều thời gian và chi phí trong quá trình thành lập. Đội ngũ tư vấn nhiệt tình, hỗ trợ tận tình."
+            data-en="Very professional consulting service, helping our company save a lot of time and costs during establishment. Enthusiastic and dedicated consulting team.">
+            Dịch vụ tư vấn rất chuyên nghiệp, giúp công ty chúng tôi tiết kiệm được rất nhiều thời gian và chi phí trong
+            quá trình thành lập. Đội ngũ tư vấn nhiệt tình, hỗ trợ tận tình.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">NM</div>
+            <div class="author-info">
+              <h4 data-vi="Nguyễn Minh" data-en="Nguyen Minh">Nguyễn Minh</h4>
+              <p data-vi="Giám đốc, Công ty TNHH ABC" data-en="Director, ABC Co., Ltd">Giám đốc, Công ty TNHH ABC</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <p class="testimonial-text"
+            data-vi="STN đã hỗ trợ chúng tôi rất tốt trong việc xử lý các thủ tục pháp lý phức tạp. Tôi rất hài lòng với sự chuyên nghiệp và hiệu quả của đội ngũ."
+            data-en="STN has supported us very well in handling complex legal procedures. I am very satisfied with the professionalism and efficiency of the team.">
+            STN đã hỗ trợ chúng tôi rất tốt trong việc xử lý các thủ tục pháp lý phức tạp. Tôi rất hài lòng với sự
+            chuyên nghiệp và hiệu quả của đội ngũ.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">TH</div>
+            <div class="author-info">
+              <h4 data-vi="Trần Hương" data-en="Tran Huong">Trần Hương</h4>
+              <p data-vi="CEO, XYZ Tech" data-en="CEO, XYZ Tech">CEO, XYZ Tech</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <p class="testimonial-text"
+            data-vi="Tôi đánh giá cao sự tận tâm và chuyên môn của STN. Họ không chỉ làm đúng mà còn tư vấn thêm nhiều điều hữu ích cho doanh nghiệp."
+            data-en="I highly appreciate STN's dedication and expertise. They not only do it right but also provide many useful consultations for the business.">
+            Tôi đánh giá cao sự tận tâm và chuyên môn của STN. Họ không chỉ làm đúng mà còn tư vấn thêm nhiều điều hữu
+            ích cho doanh nghiệp.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">LQ</div>
+            <div class="author-info">
+              <h4 data-vi="Lê Quang" data-en="Le Quang">Lê Quang</h4>
+              <p data-vi="Chủ doanh nghiệp" data-en="Business Owner">Chủ doanh nghiệp</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2 data-vi="Liên hệ với chúng tôi" data-en="Contact Us">Liên hệ với chúng tôi</h2>
+        <p data-vi="Hãy để lại thông tin, chúng tôi sẽ liên hệ tư vấn miễn phí"
+          data-en="Leave your information, we will contact you for free consultation">
+          Hãy để lại thông tin, chúng tôi sẽ liên hệ tư vấn miễn phí
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-info slide-in-left">
+          <h3 data-vi="Thông tin liên hệ" data-en="Contact Information">Thông tin liên hệ</h3>
+          <p data-vi="Chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ bạn"
+            data-en="We are always ready to listen and support you">
+            Chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ bạn
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-item-content">
+                <h4 data-vi="Địa chỉ" data-en="Address">Địa chỉ</h4>
+                <p>123 Đường ABC, Quận 1, TP.HCM</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-item-content">
+                <h4 data-vi="Điện thoại" data-en="Phone">Điện thoại</h4>
+                <p>+84 123 456 789</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div class="contact-item-content">
+                <h4>Email</h4>
+                <p>info@stnglobal.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div class="contact-item-content">
+                <h4 data-vi="Giờ làm việc" data-en="Working Hours">Giờ làm việc</h4>
+                <p data-vi="Thứ 2 - Thứ 6: 8:00 - 18:00" data-en="Mon - Fri: 8:00 - 18:00">Thứ 2 - Thứ 6: 8:00 - 18:00
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form slide-in-right" id="contactForm">
+          <div class="form-group">
+            <label for="name" data-vi="Họ và tên *" data-en="Full Name *">Họ và tên *</label>
+            <input type="text" id="name" name="name" required>
+            <span class="form-error" data-vi="Vui lòng nhập họ tên" data-en="Please enter your name">Vui lòng nhập họ
+              tên</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" data-vi="Email *" data-en="Email *">Email *</label>
+            <input type="email" id="email" name="email" required>
+            <span class="form-error" data-vi="Vui lòng nhập email hợp lệ" data-en="Please enter a valid email">Vui lòng
+              nhập email hợp lệ</span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone" data-vi="Số điện thoại *" data-en="Phone Number *">Số điện thoại *</label>
+            <input type="tel" id="phone" name="phone" required>
+            <span class="form-error" data-vi="Vui lòng nhập số điện thoại" data-en="Please enter phone number">Vui lòng
+              nhập số điện thoại</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-vi="Nội dung *" data-en="Message *">Nội dung *</label>
+            <textarea id="message" name="message" required></textarea>
+            <span class="form-error" data-vi="Vui lòng nhập nội dung" data-en="Please enter message">Vui lòng nhập nội
+              dung</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" data-vi="Gửi thông tin" data-en="Send Message">Gửi thông
+            tin</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="STN Logo">
+          <p data-vi="Đối tác tin cậy cho sự phát triển bền vững của doanh nghiệp bạn"
+            data-en="Trusted partner for your business's sustainable development">
+            Đối tác tin cậy cho sự phát triển bền vững của doanh nghiệp bạn
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-vi="Dịch vụ" data-en="Services">Dịch vụ</h4>
+          <ul>
+            <li><a href="#services" data-vi="Thành lập doanh nghiệp" data-en="Business Registration">Thành lập doanh
+                nghiệp</a></li>
+            <li><a href="#services" data-vi="Giấy phép kinh doanh" data-en="Business Licenses">Giấy phép kinh doanh</a>
+            </li>
+            <li><a href="#services" data-vi="Tư vấn chiến lược" data-en="Strategic Consulting">Tư vấn chiến lược</a>
+            </li>
+            <li><a href="#services" data-vi="Kế toán & Thuế" data-en="Accounting & Tax">Kế toán & Thuế</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 data-vi="Công ty" data-en="Company">Công ty</h4>
+          <ul>
+            <li><a href="#about" data-vi="Về chúng tôi" data-en="About Us">Về chúng tôi</a></li>
+            <li><a href="#process" data-vi="Quy trình" data-en="Process">Quy trình</a></li>
+            <li><a href="#testimonials" data-vi="Đánh giá" data-en="Testimonials">Đánh giá</a></li>
+            <li><a href="#contact" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 STN Global Development & Consulting. <span data-vi="Bản quyền thuộc về STN."
+            data-en="All rights reserved.">Bản quyền thuộc về STN.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function () {
+      emailjs.init({
+        publicKey: "YOUR_EMAILJS_PUBLIC_KEY",
+      });
+    })();
+  </script>
+
+  <!-- Tawk.to Live Chat -->
+  <script type="text/javascript">
+    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+    (function () {
+      var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+      s1.async = true;
+      s1.src = 'https://embed.tawk.to/YOUR_TAWK_PROPERTY_ID/YOUR_TAWK_WIDGET_ID';
+      s1.charset = 'UTF-8';
+      s1.setAttribute('crossorigin', '*');
+      s0.parentNode.insertBefore(s1, s0);
+    })();
+  </script>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
